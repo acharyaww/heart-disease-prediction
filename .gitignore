@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Knit outputs (heart_disease_report.pdf is checked in deliberately as the published artifact)
+*.html
+*_files/
+*_cache/
+
+# Generated images from this Rmd
+boxlot_*.jpeg
+boxplot_*.jpg
+predicted_vs_actual_bar.jpg
+roc_curve.jpg
+tpr_vs_fnr.jpg
+trupositive_vs_falsepositive.jpg
+variable_imoprtance.jpg
+variable_importance_rf.png
+cross_validation_error.jpg
+cleaned_binary_heart_data.csv
+
+# OS
+.DS_Store
